@@ -1,0 +1,40 @@
+NoteCrypt License
+=================
+
+Copyright (c) 2026 SaiMorphX. All rights reserved.
+
+NoteCrypt is free of charge. This license tells you what you may do with it.
+
+1. You may
+   - download NoteCrypt from its official release page and install it on any number of
+     your own computers;
+   - use it for any purpose, personal or for work, for free;
+   - tell others about it and share a link to the official release page.
+
+2. You may not
+   - sell NoteCrypt, or charge for it;
+   - change, patch, decompile or reverse-engineer it, except where the law allows this
+     anyway;
+   - share changed copies, or share it under another name;
+   - upload or share the program files or the zip somewhere else as a download.
+     (Please share the link instead, so everyone gets the real, checked copy.)
+
+3. Your data
+   Your notes, passwords and vault files belong to you. NoteCrypt doesn't collect, send or
+   share any of them, and this license gives no one any rights to them.
+
+4. No warranty
+   NoteCrypt is a beta, provided "as is", without any warranty of any kind, express or
+   implied, including fitness for a particular purpose. Keep your recovery words safe and keep
+   backups. To the extent the law allows, the author is not liable for any loss of data or
+   other damage from using NoteCrypt.
+
+5. Third-party parts
+   NoteCrypt includes software and data from others (Python, Tcl/Tk, cryptography,
+   argon2-cffi, mnemonic, pywinrt, segno, Princeton WordNet, and others). Each keeps its own
+   license; the notices are in the "licenses" and "dictionary" folders that come with
+   NoteCrypt. This license doesn't change their terms.
+
+6. Ending
+   If you break this license, your permission to use NoteCrypt ends. Sections 4 and 5 still
+   apply.
